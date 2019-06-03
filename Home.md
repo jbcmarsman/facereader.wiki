@@ -1,4 +1,5 @@
-    def __init__(self):
+class FaceReader:
+    [[def __init__(self):]]
     def __del__(self):
     def connect(self):
     def disconnect(self):
